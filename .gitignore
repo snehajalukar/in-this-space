@@ -1,0 +1,6 @@
+.env
+.bundle/
+vendor/bundle/
+data/
+*.pstore
+*.pstore.tmp

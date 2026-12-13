@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: in-this-space
+    runtime: ruby
+    plan: free
+    buildCommand: bundle install
+    startCommand: bundle exec ruby app.rb
+    healthCheckPath: /health
+    envVars:
+      - key: ADMIN_PASSWORD
+        sync: false
